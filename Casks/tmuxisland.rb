@@ -1,6 +1,6 @@
 cask "tmuxisland" do
-  version "1.1.2"
-  sha256 "02ad2f8fc6b33805fd44b832d79f9517792881bd36e55b125bf781140ba58f2b"
+  version "1.1.3"
+  sha256 "5790dadfdd8314ef8735ac96a673a04ae56fdb73f581f803b26379ae3a13ffa7"
 
   url "https://github.com/kgrandemange/tmux-island/releases/download/v#{version}/TmuxIsland.zip"
   name "TmuxIsland"
