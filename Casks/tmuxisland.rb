@@ -1,6 +1,6 @@
 cask "tmuxisland" do
-  version "1.1.3"
-  sha256 "5790dadfdd8314ef8735ac96a673a04ae56fdb73f581f803b26379ae3a13ffa7"
+  version "1.2.0"
+  sha256 "153b2d43681f425b5a826597b1b7411c56d7d9410dc5e0a0f3d27236de7924b5"
 
   url "https://github.com/kgrandemange/tmux-island/releases/download/v#{version}/TmuxIsland.zip"
   name "TmuxIsland"
@@ -13,7 +13,6 @@ cask "tmuxisland" do
   end
 
   depends_on macos: :sonoma
-  depends_on arch: :arm64
 
   app "TmuxIsland.app"
 
